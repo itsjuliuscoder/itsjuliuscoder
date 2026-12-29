@@ -9,6 +9,7 @@ Currently, I'm working on building fintech solutions that power Mobile Money tra
 
 ### 🚀 My Current Projects
 - **Fintech Solutions**: Leading the engineering team at MeekFi, a fintech startup in Africa, where we're building modern financial infrastructure for under-served communities across Africa.
+- **[EverydayDocs](https://www.everydaydocs.app)**: Turns a public web page into Markdown, text, PDF, Word, Excel or PowerPoint.
 
 ### 🌍 Looking to Collaborate On
 - OpenSource Projects
